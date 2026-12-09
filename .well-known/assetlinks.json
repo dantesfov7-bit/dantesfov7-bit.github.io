@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.dantesfov7_bit.twa",
+    "sha256_cert_fingerprints": ["37:69:DA:DF:7E:08:BC:7E:C0:42:3D:95:86:EB:6D:CE:B0:21:62:5D:94:CF:DC:33:09:FB:D3:A4:D9:87:A1:AC"]
+  }
+}]
